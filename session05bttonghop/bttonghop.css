@@ -1,0 +1,33 @@
+.p{
+    text-align: center;
+    background-color: blue;
+    color: white;
+}
+.gioithieu{
+    color: blue;
+}
+.trietly{
+    color: blue;
+}
+.chamsoc{
+    color: blue;
+}
+.dieutri{
+    color: blue;
+}
+.h3{
+    text-decoration: underline;
+    color: blue;
+}
+.footer{
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+.button:hover{
+    color: blue;
+    cursor: pointer;
+}
+li{
+    list-style: none;
+}

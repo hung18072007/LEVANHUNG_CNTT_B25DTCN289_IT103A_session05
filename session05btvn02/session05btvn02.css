@@ -1,0 +1,10 @@
+.Footer {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    background-color: #7fbaf5;
+}
+.link {
+    color: blue;
+    text-decoration: underline;
+}

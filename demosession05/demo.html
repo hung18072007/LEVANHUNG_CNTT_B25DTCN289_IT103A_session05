@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--Internal CSS:Trong một file HTML, trong thẻ head, sử dụng cặp thẻ style để định nghĩa ra các thuộc tính cho thẻ-->
+    <link rel="stylesheet" href="./demo.css" />
+    <style>
+      * {
+        /* Apply giành cho tất cả thẻ có trong trang web.hãy dùng để reset CSS*/
+        font-family: sans-serif;
+      }
+      h1 {
+        background-color: blue;
+      }
+
+      #heading-1 {
+        color: orange;
+        text-decoration: underline;
+      }
+      .heading-2 {
+        color: brown;
+      }
+      .font-thin {
+        font-weight: 100;
+      }
+      .font-size {
+        font-size: 24px;
+      }
+      .heading-3 {
+        color: azure;
+      }
+      .heading-3 {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!--Inline CSS: Trong thẻ mở của 1 thẻ HTML, sử dụng thuộc tính style để style cho các thẻ HTML-->
+    <h1 style="color: red; font-size: 30px">Welcome to riikei education</h1>
+
+    <h1 id="heading-1">Welcome to riikei education</h1>
+
+    <h2 class="heading-2 font-thin font-size">Đây là thẻ tiêu đề 2</h2>
+
+    <h3 class="font-size">Đây là thẻ tiêu đề 3</h3>
+
+    <div class="box">Box</div>
+
+    <h3 class="heading-3">Demo về độ ưu tiên trong CSS</h3>
+
+    <button class="button">click me</button>
+  </body>
+</html>
